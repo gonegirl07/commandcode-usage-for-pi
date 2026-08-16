@@ -1,0 +1,33 @@
+{
+  "name": "commandcode-usage-for-pi",
+  "version": "0.1.0",
+  "description": "Pi slash command that shows Command Code plan credits and rolling usage limits.",
+  "keywords": [
+    "pi",
+    "pi-package",
+    "pi-extension",
+    "commandcode",
+    "usage"
+  ],
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gonegirl07/commandcode-usage-for-pi.git"
+  },
+  "homepage": "https://github.com/gonegirl07/commandcode-usage-for-pi#readme",
+  "bugs": {
+    "url": "https://github.com/gonegirl07/commandcode-usage-for-pi/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/cc-usage.ts"
+    ]
+  }
+}
